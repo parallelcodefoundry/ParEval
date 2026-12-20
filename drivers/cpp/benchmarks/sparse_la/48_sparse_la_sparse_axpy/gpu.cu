@@ -99,8 +99,8 @@ bool validate(Context *ctx) {
     for (int trialIter = 0; trialIter < numTries; trialIter += 1) {
         // set up input
         for (size_t i = 0; i < nVals; i += 1) {
-            h_x[i] = {rand() % ctx->N, (rand() / (double) RAND_MAX) * 2.0 - 1.0};
-            h_y[i] = {rand() % ctx->N, (rand() / (double) RAND_MAX) * 2.0 - 1.0};
+            h_x[i] = {rand() % TEST_SIZE, (rand() / (double) RAND_MAX) * 2.0 - 1.0};
+            h_y[i] = {rand() % TEST_SIZE, (rand() / (double) RAND_MAX) * 2.0 - 1.0};
         }
         std::sort(h_x.begin(), h_x.end(), [](const Element &a, const Element &b) {
             return a.index < b.index;

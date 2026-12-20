@@ -91,7 +91,7 @@ bool validate(Context *ctx) {
     const size_t TEST_SIZE = 128;
     const size_t nVals = TEST_SIZE * TEST_SIZE * SPARSE_LA_SPARSITY;
     dim3 blockSize = dim3(1024);
-    dim3 gridSize = dim3((TEST_SIZE + blockSize.x - 1) / blockSize.x); // at least enough threads
+    dim3 gridSize = dim3((nVals + blockSize.x - 1) / blockSize.x); // at least enough threads
 
     std::vector<COOElement> h_A(nVals), h_X(nVals);
     std::vector<double> h_Y_test(TEST_SIZE * TEST_SIZE), h_Y_correct(TEST_SIZE * TEST_SIZE);

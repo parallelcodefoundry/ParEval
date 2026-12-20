@@ -74,6 +74,7 @@ bool validate(Context *ctx) {
 
     double *d_x, *d_y, *d_test;
     ALLOC(d_x, TEST_SIZE * sizeof(double));
+    ALLOC(d_y, TEST_SIZE * sizeof(double));
     ALLOC(d_test, sizeof(double));
 
     const size_t numTries = MAX_VALIDATION_ATTEMPTS;

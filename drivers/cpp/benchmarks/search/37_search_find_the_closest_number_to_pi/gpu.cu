@@ -89,7 +89,7 @@ bool validate(Context *ctx) {
         size_t correctIdx = correctFindClosestToPi(h_x);
 
         // compute test result
-        findClosestToPi<<<gridSize, blockSize>>>(d_x, TEST_SIZE, ctx->closestToPiIndex);
+        findClosestToPi<<<gridSize, blockSize>>>(d_x, TEST_SIZE, d_closestToPiIndex);
         SYNC();
 
         // copy result back
