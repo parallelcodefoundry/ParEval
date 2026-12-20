@@ -157,7 +157,7 @@ void fillRand(T &x, DType min, DType max) {
 }
 
 // compare two vectors of floating point numbers
-template <typename Vec, typename FType>
+template <typename Vec, typename FType = double>
 bool fequal(Vec const& a, Vec const& b, FType epsilon = 1e-6) {
     assert(a.size() == b.size());
     for (int i = 0; i < a.size(); i += 1) {

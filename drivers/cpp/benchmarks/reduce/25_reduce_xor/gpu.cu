@@ -75,8 +75,8 @@ bool validate(Context *ctx) {
     bool correct, test;
 
     bool *d_x, *d_test;
-    ALLOC(d_x, TEST_SIZE * sizeof(BOOL));
-    ALLOC(d_test, sizeof(BOOL));
+    ALLOC(d_x, TEST_SIZE * sizeof(bool));
+    ALLOC(d_test, sizeof(bool));
 
     const size_t numTries = MAX_VALIDATION_ATTEMPTS;
     for (int trialIter = 0; trialIter < numTries; trialIter += 1) {
